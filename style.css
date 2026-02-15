@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: #14A4EE;
+    background: linear-gradient(232deg, rgba(20, 164, 238, 1) 0%, rgba(18, 107, 168, 1) 19%, #0C3A6B 66%, #081F49 100%);
+}
+
+.cantiner {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+nav {
+    padding: 61px 91px 61px 104px;
+    
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    height: 41px;
+}
+
+.vibr {
+    gap: 53px;
+
+}
+
+.out {
+    position: relative;
+}
+
+input {
+    width: 191px;
+    height: 54px;
+    border-radius: 13px;
+    border: none;
+    border: 2px solid #FFFFFF;
+    background-color: transparent;
+    padding: 10px 89px 9px 39px;
+}
+
+.search-logo {
+    position: absolute;
+    top: 18px;
+    left: 17px;
+}
+
+.vibr li a {
+    text-decoration: none;
+    color: #ffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+.header-cvl {
+    margin-top: 100px;
+}
+
+.just h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 84px;
+    color: #FFFFFF;
+    max-width: 213px;
+    line-height: 1;
+}
+
+.just p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-top: 10px;
+}
+
+.just {
+    max-width: 375;
+    margin-left: 104px;
+}
+
+.just button {
+    width: 203px;
+    height: 66px;
+    border-radius: 16px;
+    color: #FFFFFF;
+    font-size: 18px;
+    border: none;
+    margin-top: 45px;
+    font-family: 'Poppins', sans-serif;
+    background: #A8E910;
+    background: linear-gradient(46deg, rgba(168, 233, 16, 1) 11%, rgba(28, 114, 39, 1) 44%);
+}
+
+.header-cvl{
+    position: relative;
+}
+
+.d-flex{
+    display: flex;
+    width: 1440px;
+}
+
+.butsi-big {
+    width: 368px;
+    height: 128px;
+    border-radius: 19px;
+    background: #368822;
+    background: linear-gradient(233deg, rgba(54, 136, 34, 1) 49%, rgba(168, 233, 16, 1) 80%);
+    padding: 28px 0 0 21px;
+    margin-top: 83px;
+    margin-left: 220px;
+}
+
+.butsi-big h4 span{
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF;
+    font-weight: 500px;
+}
+
+.butsi-big h4{
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF;
+    
+}
+
+.product{
+    display: flex;
+}
+
+.product div{
+    display: flex;
+}
+
+.social ul{
+    display: flex;
+}
+
+.social ul li{
+    list-style: none;
+}
+
+.butsi-big h6{
+    font-size: 27px;
+    font-family: 'Poppins', sans-serif;
+    color: #FFFFFF;
+    margin-left: 5px;
+}
+
+.butsi{
+    position: absolute;
+    left: 465px;
+    bottom: 342px;
+    width: 896px;
+    height: 553px;
+}
+
+.mini-1{
+    width: 112px;
+    height: 87px;
+    border-radius: 15px 0 0 0;
+    background: #368822;
+    background: linear-gradient(233deg, rgba(54, 136, 34, 1) 49%, rgba(168, 233, 16, 1) 80%);
+}
+
+
+.mini-2{
+    width: 112px;
+    height: 87px;
+    border-radius: 15px 0 0 0;
+    background: #368822;
+    background: linear-gradient(233deg, rgba(54, 136, 34, 1) 49%, rgba(168, 233, 16, 1) 80%);
+}
+
